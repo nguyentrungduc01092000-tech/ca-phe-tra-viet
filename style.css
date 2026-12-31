@@ -28,6 +28,7 @@ button.print{background:#8a5a2b;color:#fff;border:0;padding:10px 18px;border-rad
 @media print{header.site,nav.main,footer.site,button.print{display:none}body{background:#fff}}
 
 main p img{width:100%;height:auto}
+figure{margin:16px 0}figure img{width:100%;border-radius:6px}figcaption{margin-top:6px}
 a{overflow-wrap:anywhere}
 main{overflow-wrap:anywhere}
 .toolbox{border:1px solid #ddd;background:#fff;padding:18px;border-radius:6px;margin:16px 0}
